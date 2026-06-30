@@ -1,0 +1,23 @@
+# Data files — too large for GitHub
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Screenshots — drafts only, keep final report folder
+screenshots/*
+!screenshots/power_bi_report/
+
+# Docs — keep findings only
+docs/*
+!docs/phase5_findings_and_recommendations.md
+
+# Secrets
+api_key.txt
