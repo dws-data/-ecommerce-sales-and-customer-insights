@@ -62,6 +62,7 @@ ecommerce_sales_and_customer_insights/
 | **Phase 2** | Data cleaning: deduplication, nulls, date standardisation, clean views |
 | **Phase 3** | SQL analytics: 10 business questions answered across 3 domains |
 | **Phase 3b** | Customer segmentation: RFM quintile model, 6 segments exported to Postgres |
+| **Phase 3c** | NLP sentiment analysis: BERTimbau embeddings and k-means clustering on Portuguese office furniture reviews |
 | **Phase 4** | Power BI dashboard: 4-page stakeholder-ready report |
 | **Phase 5** | Findings and recommendations: business write-up |
 
@@ -92,7 +93,7 @@ ecommerce_sales_and_customer_insights/
 - **Late delivery drives poor reviews:** 37.78% of 1-star reviews involved a late order, vs. 3.0% of 5-star reviews (~12x difference)
 - **Repeat purchasing is rare:** only 2.98% of customers placed more than one order; this is consistent across all states and is a structural platform pattern, not a delivery problem
 - **Seller quality:** a small cluster of sellers has complaint rates above 55%, identifiable and actionable from existing review data
-- **Office furniture:** 21% complaint rate across 1,687 reviews, with an average score of 3.62 against a platform average of 4.04
+- **Office furniture:** 21% complaint rate across 1,687 reviews, with an average score of 3.62 against a platform average of 4.04. NLP analysis (Phase 3c) identified two root causes: fulfilment failures (incomplete or partial orders) and structural product defects, with poor seller responsiveness as a cross-cutting aggravator
 
 ---
 
@@ -107,5 +108,4 @@ ecommerce_sales_and_customer_insights/
 
 ## Future Work
 
-- **Phase 3c:** NLP sentiment analysis on Portuguese review comments (neuralmind/bert-base-portuguese-cased) to identify complaint themes by category and seller
 - **Phase 3d:** Multivariate regression to test whether the delivery-to-review relationship holds after controlling for product category, seller, price, and customer state
